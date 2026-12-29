@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .demo{
+        color: rgb(0, 187, 124);
+        font-weight: bold;
+        font-style: italic;
+        text-align: center;
+        border: 5px solid orangered;
+        border-radius: 30px;
+        background-color: beige;
+      }
+    </style>
+</head>
+<body>
+    <h3 id="Enter">Welcome to KLE Campus</h3> 
+    <button onclick="toggle()">Click</button>
+    <script>
+        function toggle(){
+        document.getElementById("Enter").classList.toggle("demo")
+        }
+    </script>
+</body>
+</html>

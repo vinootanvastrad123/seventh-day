@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            margin: 0;
+            background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSuZEf3-Egg5xxbhDg2o4SwHv6IVJM_zRt64pSvjnIxjA&s=10);
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .container{
+            width: 500px;
+            border: 2px solid rgb(6, 6, 6);
+            margin: 170px auto;
+            padding: 30px;
+            text-align: center;
+            border-radius: 20px;
+        }
+        h2{
+            color: rgb(7, 7, 7);
+        }
+        label{
+            color:rgb(13, 13, 13);
+            display: block;
+            text-align: left;
+            font-size: 24px;
+        }
+        input{
+            width: 400px;
+            padding: 15px;
+            color: cadetblue;
+            background: transparent;
+            font-size: 20px;
+            margin-bottom: 15px;
+            border-color: 2px solid white;
+            border-radius: 15px;
+        }
+        input:focus{
+            outline: none;
+        }
+        span{
+            color: red;
+        }
+        button{
+            padding: 10px 30px;
+            background-color: transparent;
+            font-size: 20px;
+            border: 2px solid bisque;
+            border-radius: 15px;
+        }
+        button:hover{
+            background-color: rgb(38, 178, 225);
+            border: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Login Form</h2>
+        <form>
+            <label>Phone Number <span>*</span></label><br>
+            <input type="text" placeholder="Enter your Mobile Number">
+            <br><br>
+            <label>Password <span>*</span></label><br>
+            <input type="password" placeholder="Enter your Password">
+            <br><br>
+            <button>Login</button>
+        </form>
+    </div>
+</body>
+</html>

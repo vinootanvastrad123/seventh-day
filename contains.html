@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <style>
+        .demo{
+            color: aqua;
+            font-style: italic;
+        }
+     </style>
+</head>
+<body>
+   <h1 id="heading" class="demo">BCA C section</h1>
+   <button onclick="contain()">Click</button>
+   <script>
+    function contain(){
+        let element=document.getElementById("heading")
+        if(element.classList.contains("demo")){
+            alert("Colours applied")
+        }
+        else{
+            alert("No colour")
+        }
+    }
+   </script>
+</body>
+</html>
